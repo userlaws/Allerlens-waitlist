@@ -46,3 +46,7 @@ Thumbs.db
 next-env.d.ts
 
 .vercel
+
+# Launch email: who it went to, and the rendered preview
+scripts/.launch-email-sent.json
+scripts/launch-email-preview.html
