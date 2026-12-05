@@ -21,24 +21,27 @@ export default function LaunchAnnouncement({ email, id }: { email: string; id: n
   return (
     <Html lang="en">
       <Head />
-      <Preview>You joined the waitlist. The app is out now, free on iPhone, no account needed.</Preview>
+      <Preview>The app you signed up for is out. It's free on iPhone and you don't need an account.</Preview>
       <Body style={{ background: c.paper, margin: 0, padding: "24px 0", fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" }}>
         <Container style={{ maxWidth: 560, margin: "0 auto", background: c.surface, border: `1px solid ${c.line}`, borderRadius: 14, padding: "32px 28px" }}>
           <Img src="https://www.allerlens.app/icon.png" alt="AllerLens" width="56" height="56" style={{ borderRadius: 12, marginBottom: 20 }} />
 
-          <Text style={{ ...p, fontSize: 24, lineHeight: "1.25", fontWeight: 600, fontFamily: "Georgia, 'Times New Roman', serif", margin: "0 0 18px" }}>
-            AllerLens is on the App Store
-          </Text>
-
           <Text style={p}>Hi,</Text>
           <Text style={p}>
-            You signed up for the AllerLens waitlist, so here is the news: the app is out for iPhone. It's free and you don't need an account.
+            You signed up for the AllerLens waitlist, and the iPhone app is now on the App Store. It's free and you don't need an account.
           </Text>
           <Text style={p}>
             You choose your allergens once. At the restaurant, take a photo of the menu, or open it from the QR code on the table or a link. AllerLens translates the menu if it needs to and marks each dish Safe, Caution, Avoid or Ask staff. Tap a dish to see why.
           </Text>
           <Text style={p}>
-            The app itself works in 10 languages, among them Spanish, French, Chinese, Korean and Arabic. On English and Spanish menus, "Show staff my allergies" puts your question on screen in the menu's language, so you can hand your phone to the server.
+            The app works in 10 languages, among them Spanish, French, Chinese, Korean and Arabic. On English and Spanish menus, "Show staff my allergies" puts your question on screen in the menu's language, so you can hand your phone to the server.
+          </Text>
+          <Text style={p}>
+            If you're traveling somewhere Spanish is spoken, there's also a free{" "}
+            <Link href="https://www.allerlens.app/allergy-cards/spanish" style={{ color: c.ink, textDecoration: "underline" }}>
+              Spanish allergy card
+            </Link>{" "}
+            on our site that you can print or keep on your phone.
           </Text>
 
           <Section style={{ margin: "26px 0" }}>

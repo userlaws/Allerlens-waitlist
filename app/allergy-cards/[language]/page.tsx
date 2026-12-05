@@ -141,10 +141,10 @@ export default async function AllergyCardPage({ params }: Props) {
         </section>
 
         <section className="mt-16 rounded-[14px] bg-stage p-6 md:p-8 print:hidden">
-          <h2 className="heading text-[26px] text-ink">The menu itself</h2>
+          <h2 className="heading text-[26px] text-ink">Checking the menu</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink">
-            The card covers the question. For the menu, AllerLens reads a photo of it, translates each dish and marks
-            it Safe, Caution, Avoid or Ask staff for the allergens you chose.
+            AllerLens reads a photo of the menu, translates each dish and marks it Safe, Caution, Avoid or Ask staff
+            for the allergens you chose.
             {lang.code === "es" &&
               " On Spanish menus, Show staff my allergies puts the same sentence as this card on your screen."}
           </p>
