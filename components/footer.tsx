@@ -15,6 +15,9 @@ export function Footer() {
         </div>
 
         <nav aria-label="Footer" className="flex flex-col text-[15px] sm:flex-row sm:gap-6">
+          <Link href="/allergy-cards" className="inline-flex min-h-11 items-center text-ink-2 hover:text-ink">
+            Allergy cards
+          </Link>
           <Link href="/privacy" className="inline-flex min-h-11 items-center text-ink-2 hover:text-ink">
             Privacy policy
           </Link>

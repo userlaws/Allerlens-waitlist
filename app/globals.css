@@ -1183,3 +1183,27 @@ img.demo-layer {
     transition: none;
   }
 }
+
+/* Allergy cards: print only the card, black on white whatever the theme */
+@media print {
+  header,
+  footer {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #fff !important;
+  }
+  main {
+    padding-top: 0 !important;
+  }
+  #allergy-card {
+    margin-top: 0 !important;
+    background: #fff !important;
+    border: 2px solid #000 !important;
+    break-inside: avoid;
+  }
+  #allergy-card * {
+    color: #000 !important;
+  }
+}
