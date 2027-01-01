@@ -8,10 +8,10 @@ export const metadata: Metadata = {
     "AllerLens privacy policy: your data lives on your device. No accounts, no sign-in, and menu photos are processed for your scan and never stored.",
 }
 
-// Mirrors docs/privacy-policy.html (October 31, 2026). Update both together.
+// Mirrors docs/privacy-policy.html (December 31, 2026). Update both together.
 export default function PrivacyPage() {
   return (
-    <DocPage title="Privacy Policy" meta="Last updated: October 31, 2026">
+    <DocPage title="Privacy Policy" meta="Last updated: December 31, 2026">
       <p>
         AllerLens (&quot;we&quot;, &quot;our&quot;, or &quot;the app&quot;) is a menu-scanning app that helps you
         identify allergens and translate menu items. This policy describes what data the app handles, how it is used,
@@ -62,6 +62,13 @@ export default function PrivacyPage() {
         a browser. Only when you tap <strong>Read this menu</strong> is the visible text of that page, or the PDF or
         menu pictures it shows, sent to our server to be read. Page text is read by Anthropic only; pictures are read
         the same way as photos. The link itself is not sent to us. As with photos, nothing is stored on our servers.
+      </p>
+
+      <h2>Website waitlist</h2>
+      <p>
+        If you join the waitlist on allerlens.app, we store your email address and use it only to email you about
+        AllerLens. The list is kept in a database hosted by Neon and the emails are sent through Resend. You can leave
+        with the unsubscribe link in the welcome email, or by writing to us.
       </p>
 
       <h2>Reports you send</h2>

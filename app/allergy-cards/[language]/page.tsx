@@ -3,7 +3,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { AppStoreLink } from "@/components/app-store-link"
+import { WaitlistLink } from "@/components/waitlist-link"
 import { AllergyCardBuilder } from "@/components/allergy-card-builder"
 import { ALLERGENS, BUILT_LANGUAGES, findLanguage } from "@/lib/allergy-cards"
 import { SITE_URL } from "@/lib/site"
@@ -144,11 +144,11 @@ export default async function AllergyCardPage({ params }: Props) {
           <h2 className="heading text-[26px] text-ink">Checking the menu</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink">
             AllerLens reads a photo of the menu, translates each dish and marks it Safe, Caution, Avoid or Ask staff
-            for the allergens you chose.
+            for the allergens you chose. It isn&apos;t available to download right now.
             {lang.code === "es" &&
               " On Spanish menus, Show staff my allergies puts the same sentence as this card on your screen."}
           </p>
-          <AppStoreLink className="mt-6" label="Get AllerLens for iPhone" />
+          <WaitlistLink className="mt-6" />
         </section>
 
         <p className="mt-10 text-[14px] leading-relaxed text-ink-2 print:hidden">

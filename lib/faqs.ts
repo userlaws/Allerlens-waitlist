@@ -62,8 +62,8 @@ export const faqs = [
   },
   {
     group: "Getting it",
-    question: "What does it cost, and where does it run?",
+    question: "Can I download it?",
     answer:
-      "AllerLens is free, with no in-app purchases and no subscription. It runs on iPhone only. There is no iPad or Android version.",
+      "Not right now. AllerLens is off the App Store. Join the waitlist on the home page and we'll email you if it comes back. It was made for iPhone, with no iPad or Android version.",
   },
 ]

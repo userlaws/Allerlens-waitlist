@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { AppStoreLink } from "@/components/app-store-link"
+import { WaitlistLink } from "@/components/waitlist-link"
 import { BUILT_LANGUAGES } from "@/lib/allergy-cards"
 
 export const metadata: Metadata = {
@@ -53,9 +53,9 @@ export default function AllergyCardsIndex() {
           <h2 className="heading text-[26px] text-ink">For the menu itself</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink">
             AllerLens reads a photo of the menu, translates each dish and marks it Safe, Caution, Avoid or Ask staff
-            for the allergens you chose. It's free on iPhone.
+            for the allergens you chose. It isn't available to download right now.
           </p>
-          <AppStoreLink className="mt-6" label="Get AllerLens for iPhone" />
+          <WaitlistLink className="mt-6" />
         </section>
       </main>
       <Footer />

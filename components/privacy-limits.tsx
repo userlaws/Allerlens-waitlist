@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { AppStoreLink } from "./app-store-link"
+import { WaitlistLink } from "./waitlist-link"
 
 // Two plain statements, side by side: what stays on the phone, and what the app cannot promise.
 // Wording follows docs/privacy-policy.html and the App Store description.
@@ -26,8 +26,8 @@ export function PrivacyLimits() {
             before you order, especially if your allergy is severe.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
-            <AppStoreLink />
-            <span className="text-[15px] text-ink-2">Free · iPhone only</span>
+            <WaitlistLink />
+            <span className="text-[15px] text-ink-2">iPhone only</span>
           </div>
         </div>
       </div>

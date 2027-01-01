@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { AppStoreLink } from "./app-store-link"
+import { WaitlistForm } from "./waitlist-form"
 import { DemoScreen } from "./app-demo"
 
 // The only phone on the page: the real app playing a 14s loop on a pale sage panel.
@@ -25,10 +25,10 @@ export function Hero() {
           Scan a menu, open it from the QR code on the table, or upload a PDF. AllerLens translates it and checks every
           dish against the allergens you chose.
         </p>
-        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-          <AppStoreLink />
-          <span className="text-[15px] text-ink-2">Free · iPhone only · No account</span>
-        </div>
+        <p className="mt-6 max-w-[30rem] text-[17px] font-semibold text-ink">
+          AllerLens isn&apos;t available to download right now. Join the waitlist and we&apos;ll email you if it comes back.
+        </p>
+        <WaitlistForm className="mt-5" />
       </div>
 
       <div ref={ref} className="flex justify-center rounded-[36px] bg-stage px-6 py-10 md:py-12">

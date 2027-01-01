@@ -10,11 +10,10 @@ import "./globals.css"
 // The app's display face: Fraunces SemiBold, the only weight it loads
 const fraunces = Fraunces({ subsets: ["latin"], weight: "600", variable: "--font-fraunces", display: "swap" })
 
-const APP_STORE_URL = "https://apps.apple.com/app/id6802429618"
 const TITLE = "AllerLens: scan restaurant menus for food allergens"
 
 const description =
-  "Scan a menu, open it from the QR code on the table, or upload a PDF. AllerLens translates it and checks every dish against the allergens you chose. Free on the App Store for iPhone."
+  "Scan a menu, open it from the QR code on the table, or upload a PDF. AllerLens translates it and checks every dish against the allergens you chose. Join the waitlist for the iPhone app."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,8 +24,6 @@ export const metadata: Metadata = {
   description,
   // The site answers on www, so every canonical is built from metadataBase
   alternates: { canonical: "/" },
-  // Safari shows its Smart App Banner from this
-  other: { "apple-itunes-app": "app-id=6802429618" },
   keywords: [
     "food allergy app",
     "allergy menu scanner",
@@ -101,27 +98,6 @@ export default function RootLayout({
   return (
     // next-themes sets the "dark" class before paint, so the server markup differs on purpose
     <html lang="en" suppressHydrationWarning className={fraunces.variable}>
-      <head>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "MobileApplication",
-              name: "AllerLens",
-              url: SITE_URL,
-              operatingSystem: "iOS",
-              applicationCategory: "LifestyleApplication",
-              offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-              installUrl: APP_STORE_URL,
-              downloadUrl: APP_STORE_URL,
-              screenshot: [`${SITE_URL}/screens/avoid-and-why.webp`, `${SITE_URL}/screens/translated-menu.webp`],
-              author: { "@type": "Person", name: "Imanol Aracena" },
-              description,
-            }),
-          }}
-        />
-      </head>
       <body>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           {children}

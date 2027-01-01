@@ -20,7 +20,7 @@ function ConfirmContent() {
           </Link>
         }
       >
-        <p>Your email is confirmed. A welcome email is on its way. AllerLens is now on the App Store for iPhone.</p>
+        <p>Your email is confirmed. A welcome email is on its way. We&apos;ll write if AllerLens comes back.</p>
       </StatusPanel>
     )
   }
@@ -42,8 +42,7 @@ function ConfirmContent() {
         }
       >
         <p>
-          Confirmation links expire after 48 hours, and each one works once. The waitlist is closed now that AllerLens
-          is on the App Store.
+          Confirmation links expire after 48 hours, and each one works once. Join again from the home page to get a new one.
         </p>
       </StatusPanel>
     )

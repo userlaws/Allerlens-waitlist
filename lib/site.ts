@@ -4,7 +4,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.allerl
 export const PROMO_VIDEO = {
   title: "AllerLens: scan a restaurant menu for food allergens",
   description:
-    "AllerLens reads a restaurant menu from a photo, a link or a QR code, translates it, and labels every dish Safe, Caution, Avoid or Ask staff for the allergens you chose. Free for iPhone.",
+    "AllerLens reads a restaurant menu from a photo, a link or a QR code, translates it, and labels every dish Safe, Caution, Avoid or Ask staff for the allergens you chose.",
   // The day the video went live on the site
   uploadDate: "2026-11-10",
   seconds: 41,

@@ -32,7 +32,7 @@ export default function ConfirmWaitlist({ confirmUrl }: { confirmUrl: string }) 
           </Text>
 
           <Text style={{ fontSize: 16, color: brand.sub, margin: "0 0 24px", textAlign: "center", lineHeight: 1.6 }}>
-            Hi — please confirm you want waitlist updates for AllerLens. Click the button below to secure your spot.
+            Hi, please confirm you want to join the AllerLens waitlist. Use the button below.
           </Text>
 
           <Section style={{ textAlign: "center", marginBottom: 24 }}>

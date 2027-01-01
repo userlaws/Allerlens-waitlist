@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { ThemeSwitch } from "./theme-switch"
-import { AppStoreLink } from "./app-store-link"
+import { WaitlistLink } from "./waitlist-link"
 
 const links = [
   { href: "/#privacy", label: "Privacy" },
@@ -26,7 +26,7 @@ export function Header() {
 
         <div className="flex items-center gap-2 sm:gap-3">
           <ThemeSwitch />
-          <AppStoreLink className="min-h-10 whitespace-nowrap px-4 text-[15px]" label="Get the app" />
+          <WaitlistLink className="min-h-10 whitespace-nowrap px-4 text-[15px]" />
         </div>
       </div>
     </header>

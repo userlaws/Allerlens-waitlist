@@ -136,7 +136,6 @@ export function ScanSection() {
             menu is read, translated into English or Spanish, and checked against your allergens. Scanning needs an
             internet connection.
           </p>
-          <p className="mt-4 text-[15px] text-ink-2">The QR code in the demo is real: scan it to open AllerLens on the App Store.</p>
         </div>
 
         <div ref={ref} data-seen={seen} className="app-screen mx-auto w-full max-w-[420px] overflow-hidden p-5 sm:p-6">
