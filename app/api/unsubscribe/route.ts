@@ -24,7 +24,9 @@ export async function GET(req: Request) {
 
 export async function POST(req: Request) {
   try {
-    const { email } = await req.json();
+    // Mail apps' one-click unsubscribe posts a form, with the address in the link
+    const body = await req.json().catch(() => null);
+    const email = body?.email ?? new URL(req.url).searchParams.get('email');
 
     if (!email) {
       return NextResponse.json({ error: 'Email required' }, { status: 400 });
